@@ -106,8 +106,8 @@ Adaptations for the new XVM release:
 * Minor code optimizations & fixes
 * Fixed download errors handling
 * Fixed 'Keep old XVM configuration file' option:
-* * Backup of your current config file will be made if the file exists
-* * The current config file will be preserved even if an old config file exists
+  * Backup of your current config file will be made if the file exists
+  * The current config file will be preserved even if an old config file exists
 * Greatly reduced application size (now ~450 kB)
 
 ## XVM Updater v1.1
