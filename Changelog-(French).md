@@ -107,8 +107,8 @@ Adaptations pour la nouvelle version d'XVM :
   * Optimisation et correction du code
   * Correction de l'affichage des erreurs
   * Correction de l'option 'Garder l'ancienne configuration d'XVM' :
-  * * Une copie de sauvegarde de votre fichier de configuration actuel est désormais faite
-  * * Le fichier de config actuel est préservé même si un vieux fichier de config existe déjà
+    * Une copie de sauvegarde de votre fichier de configuration actuel est désormais faite
+    * Le fichier de config actuel est préservé même si un vieux fichier de config existe déjà
   * Diminution considérable du poids de l'application (désormais ~450 ko)
 
 ## XVM Updater v1.1
