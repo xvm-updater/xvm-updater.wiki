@@ -1,3 +1,11 @@
+## XVM Updater v2.9
+
+* Mise en place du nouveau back-end d'XVM Updater (nouveau domaine et HTTPS par défaut)
+* Support Hi-DPI, l'interface graphique va se mettre à l'échelle en fonction de la résolution de votre écran
+* Nouveau système de téléchargement qui utilise URL Moniker (Windows) au lieu de IdHTTP
+* Nettoyage et optimisation du code
+* Ajout de l'espagnol
+
 ## XVM Updater v2.8
 
 Adaptations pour la nouvelle version d'XVM :
@@ -6,7 +14,7 @@ Adaptations pour la nouvelle version d'XVM :
 
 ## XVM Updater v2.7.2
 
-  * L'extraction des archives est désormais réalisée par Abbrevia TAbUnzipper au lieu du !ShellUnzip de Windows
+  * L'extraction des archives est désormais réalisée par Abbrevia TAbUnzipper au lieu du ShellUnzip de Windows
   * Correction du bug causant la mauvaise détection du répertoire d'installation de WoT
   * Optimisation de l'icône de l'application et réduction de la taille de l'exécutable
 
@@ -23,14 +31,14 @@ Adaptations pour la nouvelle version d'XVM :
   * Ajout de l'affichage dynamique de la révision de la dernière nightly
   * Correction de l'erreur de violation d'accès mémoire silencieuse causant une mauvaise détection de la version du jeu
   * Correction de l'affichage de code HTML dans les menus déroulants dans de rares cas
-  * Ajout du Néerlandais
+  * Ajout du néerlandais
   * Correction de la traduction russe
   * Correction de la traduction polonaise
 
 ## XVM Updater v2.6
 
   * Correction d'un bug causant un mauvais fonctionnement de l'option 'Garder l'ancienne configuration'
-  * Ajout du Finlandais
+  * Ajout du finlandais
   * Correction de la traduction allemande
 
 ## XVM Updater v2.5
