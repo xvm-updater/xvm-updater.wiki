@@ -1,10 +1,10 @@
 ## XVM Updater v2.9
 
-* Adaptations for the new XVM Updater backend (new domain, HTTPS)
+* Adaptations for the new XVM Updater backend (new domain, HTTPS and completely automatic)
 * Hi-DPI support, the graphical user interface will now scale according to your monitor's resolution
 * New download system using Windows' URL Moniker, dropping IdHTTP
 * Code clean-up and optimizations
-* Added Spanish language
+* Language selection UI improvement, added Spanish language and fixed the English language flag
 
 ## XVM Updater v2.8
 
