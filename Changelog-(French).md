@@ -4,7 +4,7 @@
 * Support Hi-DPI, l'interface graphique va se mettre à l'échelle en fonction de la résolution de votre écran
 * Nouveau système de téléchargement qui utilise URL Moniker (Windows) au lieu de IdHTTP
 * Nettoyage et optimisation du code
-* Ajout de l'espagnol
+* Modifications de l'interface de sélection de la langue, ajout de l'espagnol et changement du drapeau pour la langue anglaise
 
 ## XVM Updater v2.8
 
