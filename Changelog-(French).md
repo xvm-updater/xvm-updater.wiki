@@ -1,3 +1,7 @@
+## XVM Updater v2.10
+
+* La détection de la version de WoT se fait désormais en lisant le contenu de `version.xml` au lieu de charger les informations de version de `worldoftanks.exe`
+
 ## XVM Updater v2.9
 
 * Mise en place du nouveau back-end d'XVM Updater (nouveau domaine et HTTPS par défaut)
