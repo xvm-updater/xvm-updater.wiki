@@ -1,3 +1,7 @@
+## XVM Updater v2.10
+
+* Detect WoT version from `version.xml` instead of reading file version information from `worldoftanks.exe`
+
 ## XVM Updater v2.9
 
 * Adaptations for the new XVM Updater backend (new domain, HTTPS and completely automatic)
@@ -98,9 +102,9 @@ Adaptations for the new XVM release:
 
 * Code optimizations
 * Removed reports sending
-* Fixed minor display bug in the french version
+* Fixed minor display bug in the French version
 * Fixed progress bar display bug when the installation is finished
-* Modified manual selection of the Wot installation directory (now "worldoftanks.exe" has to exist)
+* Modified manual selection of the WoT installation directory (now "worldoftanks.exe" has to exist)
 * Modified user interface: removed 'About' section and some controls were reworked
 * Added XVM test versions support (dynamically loaded at runtime)
 * Added XVM configuration file choice (dynamically loaded at runtime)
@@ -142,7 +146,7 @@ Adaptations for the new XVM release:
 * All final features implemented
 * Code reworking
 * Added report sending support
-* Added manual localization support (french/english)
+* Added manual localization support (French/English)
 * Added working links in About section
 * Added redirected files download support
 * Install/update procedure now look at WoT client version (in order to provide the right update ​sc​ri​pt when the game is getting a newer version)
